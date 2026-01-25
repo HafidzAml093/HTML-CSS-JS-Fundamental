@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Selamat Datang Interaktif</title>
+    <!-- Google Fonts untuk tampilan lebih keren -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Selamat Datang di Website Saya!</h1>
+      <p>Isi data dirimu yuk!</p>
+    </header>
+
+    <main class="container">
+      <form id="myForm" class="cute-form">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap Kamu:</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Ketik nama kamu di sini..."
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="umur">Umur Kamu:</label>
+          <input
+            type="number"
+            id="umur"
+            name="umur"
+            min="10"
+            max="18"
+            placeholder="Contoh: 13"
+            required
+          />
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Kirim & Dapatkan Salam Spesial! ✨
+        </button>
+      </form>
+
+      <!-- Tempat pesan selamat datang muncul -->
+      <div id="welcomeMessage" class="welcome hidden">
+        <h2>Selamat Datang, <span id="userName"></span>! 🎉</h2>
+        <p>Kamu berumur <span id="userAge"></span> tahun. Keren banget! 🚀</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Dibuat dengan ❤️ oleh [Nama Kamu] © 2026</p>
+    </footer>
+
+    <script src="form.js"></script>
+  </body>
+</html>
