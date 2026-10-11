@@ -1,0 +1,90 @@
+========================================= HTML =============================
+
+<div class="container">
+  <h2>📋To Do List</h2>
+  <div class="input-area">
+    <input type="text" id="inputTugas" placeholder="Tugas Hari ini">
+    <button onclick="tambahTugas()">Tambah</button>
+  </div>
+  <ul id="daftarTugas"></ul>
+  <p id="infoKosong">Belum ada Tugas Hari ini</p>
+</div>
+
+
+======================================================== CSS ===========================
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f0f2f5;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  width: 350px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+#inputTugas {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.input-area button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4facfe;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.input-area button:hover {
+  background: #0090e7;
+}
+
+
+============================================= js ===============================
+function tambahTugas(){
+  const input = document.getElementById("inputTugas");
+  const teks = input.value.trim();
+
+  if (teks === ""){
+    alert("tugas tidak boleh kosong!");
+    return;
+  }
+
+  const daftar = document.getElementById("daftarTugas");
+  const li = document.getElementById("li");
+
+  const span = document.createElement("span");
+  span.textContent = teks;
+  span.onclick = function () {
+    li.classList.toggle("selesai");
+  };
+
+  const btnHapus
+}
